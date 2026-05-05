@@ -1,0 +1,9 @@
+# Runtime — installed automatically when users do: pip install django-arcaptcha
+# Listed here so contributors can do: pip install -r requirements.txt
+Django>=4.2
+djangorestframework>=3.14
+arcaptcha-python>=0.1.2
+
+# Dev / test — only needed when working on the library itself
+pytest>=7
+pytest-django>=4

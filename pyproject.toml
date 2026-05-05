@@ -1,0 +1,51 @@
+[build-system]
+requires      = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name            = "django-arcaptcha"
+version         = "1.0.0"
+description     = "Arcaptcha integration for Django REST Framework — field, mixin, and validator."
+readme          = "README.md"
+license         = { text = "MIT" }
+requires-python = ">=3.10"
+keywords        = ["django", "arcaptcha", "captcha", "drf", "rest-framework"]
+
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Framework :: Django",
+    "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.0",
+    "Framework :: Django REST Framework",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+
+# Installed automatically when someone does: pip install django-arcaptcha
+dependencies = [
+    "Django>=4.2",
+    "djangorestframework>=3.14",
+    "arcaptcha-python>=0.1.2",
+]
+
+[project.optional-dependencies]
+# For contributors working on the library: pip install -e ".[dev]"
+dev = [
+    "pytest>=7",
+    "pytest-django>=4",
+]
+
+[project.urls]
+Homepage = "https://github.com/rassoulshah/django-arcaptcha"
+Issues   = "https://github.com/rassoulshah/django-arcaptcha/issues"
+
+[tool.setuptools.packages.find]
+include = ["arcaptcha*"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "tests.settings"
+python_files           = ["tests.py", "test_*.py"]
