@@ -16,7 +16,6 @@ classifiers = [
     "Framework :: Django",
     "Framework :: Django :: 4.2",
     "Framework :: Django :: 5.0",
-    "Framework :: Django REST Framework",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3.10",
@@ -25,7 +24,6 @@ classifiers = [
     "Topic :: Security",
 ]
 
-# Installed automatically when someone does: pip install django-arcaptcha
 dependencies = [
     "Django>=4.2",
     "djangorestframework>=3.14",
@@ -33,7 +31,6 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# For contributors working on the library: pip install -e ".[dev]"
 dev = [
     "pytest>=7",
     "pytest-django>=4",
